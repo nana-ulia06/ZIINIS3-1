@@ -1,0 +1,14 @@
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\bin\Debug\net8.0\LR8.exe
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\bin\Debug\net8.0\LR8.deps.json
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\bin\Debug\net8.0\LR8.runtimeconfig.json
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\bin\Debug\net8.0\LR8.dll
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\bin\Debug\net8.0\LR8.pdb
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\obj\Debug\net8.0\LR8.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\obj\Debug\net8.0\LR8.AssemblyInfoInputs.cache
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\obj\Debug\net8.0\LR8.AssemblyInfo.cs
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\obj\Debug\net8.0\LR8.csproj.CoreCompileInputs.cache
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\obj\Debug\net8.0\LR8.dll
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\obj\Debug\net8.0\refint\LR8.dll
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\obj\Debug\net8.0\LR8.pdb
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\obj\Debug\net8.0\LR8.genruntimeconfig.cache
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR8\LR8\obj\Debug\net8.0\ref\LR8.dll

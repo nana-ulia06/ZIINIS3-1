@@ -1,0 +1,14 @@
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\bin\Debug\net8.0\LR11.exe
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\bin\Debug\net8.0\LR11.deps.json
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\bin\Debug\net8.0\LR11.runtimeconfig.json
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\bin\Debug\net8.0\LR11.dll
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\bin\Debug\net8.0\LR11.pdb
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\obj\Debug\net8.0\LR11.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\obj\Debug\net8.0\LR11.AssemblyInfoInputs.cache
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\obj\Debug\net8.0\LR11.AssemblyInfo.cs
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\obj\Debug\net8.0\LR11.csproj.CoreCompileInputs.cache
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\obj\Debug\net8.0\LR11.dll
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\obj\Debug\net8.0\refint\LR11.dll
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\obj\Debug\net8.0\LR11.pdb
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\obj\Debug\net8.0\LR11.genruntimeconfig.cache
+D:\Университет\3 курс\5 сем\ЗИиНИС\LR11\LR11\LR11\obj\Debug\net8.0\ref\LR11.dll

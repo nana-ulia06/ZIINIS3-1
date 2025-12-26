@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\3 \u043A\u0443\u0440\u0441\\5 \u0441\u0435\u043C\\\u0417\u0418\u0438\u041D\u0418\u0421\\LR8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B7DDFBD-4449-431E-9AF7-49ED7CB94762}|LR8\\LR8.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\3 \u043A\u0443\u0440\u0441\\5 \u0441\u0435\u043C\\\u0437\u0438\u0438\u043D\u0438\u0441\\lr8\\lr8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B7DDFBD-4449-431E-9AF7-49ED7CB94762}|LR8\\LR8.csproj|solutionrelative:lr8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 362,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\3 \u043A\u0443\u0440\u0441\\5 \u0441\u0435\u043C\\\u0417\u0418\u0438\u041D\u0418\u0421\\LR8\\LR8\\Program.cs",
+              "RelativeDocumentMoniker": "LR8\\Program.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\3 \u043A\u0443\u0440\u0441\\5 \u0441\u0435\u043C\\\u0417\u0418\u0438\u041D\u0418\u0421\\LR8\\LR8\\Program.cs",
+              "RelativeToolTip": "LR8\\Program.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAYwHMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:31:59.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 790,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
